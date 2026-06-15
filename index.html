@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Currículo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Pedro Henrique</h1>
+
+        <h2>Sobre Mim</h2>
+        <p>
+            Sou estudante da área de tecnologia e tenho interesse em
+            programação, desenvolvimento web e manutenção de computadores.
+        </p>
+
+        <h2>Formação</h2>
+        <ul>
+            <li>Ensino Médio - Completo</li>
+            <li>Curso de Informática</li>
+        </ul>
+
+        <h2>Habilidades</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Pacote Office</li>
+        </ul>
+
+        <h2>Contato</h2>
+        <p>Email: pedrohenriqueoliveira.g256@email.com</p>
+        <p>Telefone: (38) 9756-9711</p>
+
+        <h2>Objetivo</h2>
+        <p>
+            Buscar oportunidades para desenvolver conhecimentos na área de tecnologia.
+        </p>
+
+        <hr>
+
+        <h2>Alterar Tema</h2>
+
+        <button onclick="temaClaro()">Tema Claro</button>
+        <button onclick="temaEscuro()">Tema Escuro</button>
+
+        <hr>
+
+        <h2>Quiz Sobre Mim</h2>
+
+        <p>Qual área da tecnologia eu mais gosto?</p>
+
+        <button onclick="resposta('errado')">Design Gráfico</button>
+        <button onclick="resposta('certo')">Programação</button>
+        <button onclick="resposta('errado')">Contabilidade</button>
+
+        <p id="resultado"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
